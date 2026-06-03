@@ -75,7 +75,7 @@ function removeNodesGreaterThan(head, x) {
 const list = new LinkedList();
 list.addNode(10);
 list.addNode(5);
-list.addNode(-12);
+list.addNode(2);
 list.addNode(7);
 list.addNode(3);
 list.addNode(9);
@@ -86,7 +86,7 @@ list.display();
 
 let list_head = list.head;
 
-const modifiedHead = removeNodesGreaterThan(list_head, -6);
+const modifiedHead = removeNodesGreaterThan(list_head, 7);
 console.log("After remove: ");
 temp = modifiedHead;
 result = [];
