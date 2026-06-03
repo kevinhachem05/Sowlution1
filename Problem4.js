@@ -30,4 +30,4 @@ console.log(isValidBrackets("()[]{}"));
 console.log(isValidBrackets("([{}])"));         
 console.log(isValidBrackets("("));               
 console.log(isValidBrackets("[(])"));
-console.log(isValidBrackets("vhjgkjb"));           
+         
