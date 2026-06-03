@@ -46,9 +46,12 @@ function validateEmail(email) {
 
 
 
-console.log("", validateEmail(".@gt.tg"));
-// console.log("Email Validation Results jhon@doe@gmail.com:", validateEmail("jhon@doe@gmail.com"));
-// console.log("Email Validaiton Results john@gmail.c", validateEmail("jhon@gmail.c"));
-// console.log("Email Validation Results john@.com", validateEmail("jhon@.com"));
+console.log("Email Validation Results jhondoe@gmail.com:", validateEmail("jhon@doe@gmail.com"))
+console.log("Email Validation Results jhon@doe@gmail.com:", validateEmail("jhon@doe@gmail.com"));
+console.log("Email Validaiton Results john@gmail.c", validateEmail("jhon@gmail.c"));
+console.log("Email Validation Results john@.com", validateEmail("jhon@.com"));
+
+
+
 
 
