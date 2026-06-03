@@ -44,5 +44,5 @@ function probabilityToBeatBoss(suit, animal, fruit) {
   return (finalProbability * 100).toFixed(1) + "%";
 }
 
-console.log(probabilityToBeatBoss("Heartssss", "Lion", "Mango"));
+console.log(probabilityToBeatBoss("Hearts", "Lion", "Mango"));
 
